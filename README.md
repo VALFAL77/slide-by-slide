@@ -13,7 +13,7 @@
 
 ## 开始使用
 
-**支持本地 Skills 的助手**：下载发布包并解压，把包含 `SKILL.md` 和 `assets/` 的整个 `slide-by-slide` 文件夹放到客户端识别的技能目录。以 Codex 的项目级用法为例，目录为 `.agents/skills/slide-by-slide/`。在新对话中输入：
+**支持本地 Skills 的助手**：在仓库首页点击 **Code → Download ZIP**（或[直接下载 ZIP](https://github.com/VALFAL77/slide-by-slide/archive/refs/heads/main.zip)）并解压，将包含 `SKILL.md`、`assets/` 和 `references/` 的解压目录重命名为 `slide-by-slide`，放到客户端识别的技能目录。以 Codex 的项目级用法为例，目录为 `.agents/skills/slide-by-slide/`。在新对话中输入：
 
 > 使用 $slide-by-slide，帮我准备一个十分钟的项目提案。听众第一次接触这个主题，请先和我确定每一章讲什么。
 
